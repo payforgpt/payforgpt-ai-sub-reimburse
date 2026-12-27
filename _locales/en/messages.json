@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "AI Cost & China VAT Helper — PayForGPT"
+  },
+  "extShortName": {
+    "message": "AI VAT Calc"
+  },
+  "extDesc": {
+    "message": "Local ChatGPT, Claude & Gemini cost calculator, China e-invoices (1% general / 3% special), OA memos and HK/MO/TW fees."
+  },
+  "extActionTitle": {
+    "message": "AI Cost & China VAT Helper (PayForGPT)"
+  }
+}
